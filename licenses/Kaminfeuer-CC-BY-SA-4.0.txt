@@ -1,0 +1,10 @@
+Video title: Kaminfeuer.webm
+Creator: Larvis
+Source: https://commons.wikimedia.org/wiki/File:Kaminfeuer.webm
+Original media: https://upload.wikimedia.org/wikipedia/commons/b/be/Kaminfeuer.webm
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+License text: https://creativecommons.org/licenses/by-sa/4.0/
+
+The video was transcoded from WebM/VP8 to MP4/H.264 for playback compatibility. The original is 1280x720; the included clip is silent and loops in the app.
+
+Required attribution: “Kaminfeuer.webm” by Larvis, via Wikimedia Commons, licensed under CC BY-SA 4.0. Changes: transcoded to MP4/H.264; audio omitted.
